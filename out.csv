@@ -1,0 +1,6 @@
+date,amount,merchant,note,true_label,pred_label,score
+2025-09-01,250.5,Silpo,арбуз,groceries,groceries,1.0
+2025-09-02,899.0,Zara,футболка,clothes,clothes,1.0
+2025-09-03,120.0,Kiosk,жвачка і вода,groceries,groceries,1.0
+2025-09-04,1999.0,Comfy,кабель і миша,other,other,0.0
+2025-09-05,450.0,АТБ,овочі і хліб,groceries,groceries,1.0
